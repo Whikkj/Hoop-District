@@ -3,16 +3,7 @@
 Site institucional + sistema de gestão de uma escolinha de basquete.
 Stack: **HTML5, CSS3, JavaScript, PHP (PDO) e MySQL** — sem frameworks.
 
-## Status do projeto
-
-| Etapa | Conteúdo | Situação |
-|---|---|---|
-| 1 | Planejamento e arquitetura | ✅ |
-| 2 | Identidade visual e site público (início, sobre, planos, horários, contato) | ✅ |
-| 3 | Banco de dados, cadastro, login, sessões, recuperação de senha | ✅ |
-| 4 | Área do aluno completa, pagamentos PIX/cartão simulados, frequência | ✅ |
-| 5 | Painel admin completo (alunos, planos, pagamentos, aulas, chamada) | ⏳ |
-| 6 | Testes finais e ajustes | ⏳ |
+## Status do projet
 
 **O que já funciona nesta entrega:** site público lendo do banco; cadastro de aluno
 (com responsável legal e consentimento para menores); login/logout; recuperação de senha
